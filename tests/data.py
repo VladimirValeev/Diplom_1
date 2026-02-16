@@ -1,0 +1,30 @@
+from ingredient_types import INGREDIENT_TYPE_SAUCE, INGREDIENT_TYPE_FILLING
+
+BUN_NAME = "Space bun"
+BUN_PRICE = 50.0
+
+DEFAULT_INGREDIENT_NAME = "Sauce"
+DEFAULT_INGREDIENT_PRICE = 10.0
+DEFAULT_INGREDIENT_TYPE = INGREDIENT_TYPE_SAUCE
+
+RECEIPT_SAUCE_NAME = "Spicy-X"
+RECEIPT_SAUCE_PRICE = 10.0
+RECEIPT_SAUCE_TYPE = INGREDIENT_TYPE_SAUCE
+
+RECEIPT_FILLING_NAME = "Meteor meat"
+RECEIPT_FILLING_PRICE = 20.0
+RECEIPT_FILLING_TYPE = INGREDIENT_TYPE_FILLING
+
+REMOVE_NAMES = ["I1", "I2", "I3"]
+
+MOVE_CASES = [
+    (["A", "B", "C"], 0, 2, ["B", "C", "A"]),
+    (["A", "B", "C"], 2, 0, ["C", "A", "B"]),
+    (["A", "B", "C", "D"], 1, 1, ["A", "B", "C", "D"]),
+]
+
+PRICE_CASES = [
+    ([], 100.0),                 # bun 50*2
+    ([10.0], 110.0),
+    ([10.0, 20.0, 5.0], 135.0),
+]
